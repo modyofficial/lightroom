@@ -1,0 +1,3473 @@
+{
+  "actions": {
+    "Activity:Room:Entered": {
+      "event.workflow": "Panel",
+      "event.subcategory": "ActivityPanel",
+      "event.subtype": "panel-visible"
+    },
+    "Albums:AddPhotos": {
+      "event.workflow": "Import",
+      "event.subcategory": "ImportFilePicker",
+      "event.subtype": "show"
+    },
+    "Albums:Album:Created": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "create-album"
+    },
+    "Albums:Album:Deleted": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "delete-album"
+    },
+    "Albums:Album:Renamed": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "rename-album"
+    },
+    "Albums:Folders:Add": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "add"
+    },
+    "Albums:Folder:Created": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "create-folder"
+    },
+    "Albums:Folder:Deleted": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "delete-folder"
+    },
+    "Albums:Folder:Renamed": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Album",
+      "event.subtype": "rename-folder"
+    },
+    "Auth:AccountSwitch": {
+      "event.workflow": "Authentication",
+      "event.subcategory": "Login",
+      "event.subtype": "AccountSwitch",
+      "content.id": "@{lrm.auth.prevguid}"
+    },
+    "AutoPanel:Background:Apply": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "background-apply"
+    },
+    "AutoPanel:Error:Background": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "autopanel-error",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.eror.desc}",
+      "ecebt.error_code": "@{lrm.error.code}" 
+    },
+    "AutoPanel:Error:Init": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "autopanel-error",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.eror.desc}",
+      "ecebt.error_code": "@{lrm.error.code}" 
+    },    
+    "AutoPanel:FixAngle:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "fix-angle-on"
+    },
+    "AutoPanel:GetStarted": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "get-started"
+    },
+    "AutoPanel:Init": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "autopanel-analysis",
+      "event.count": "@{lrm.gauge}",
+      "event.itemlist": "@{lrm.autopanel.features}"
+    },
+    "AutoPanel:IntroToast": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "autopanel-toast"
+    },
+    "AutoPanel:Onboarding": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "autopanel-onboarding"
+    },
+    "AutoPanel:Retouch:Apply": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "retouch-apply"
+    },
+    "AutoPanel:SceneBalance:Apply": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "scene-apply"
+    },
+    "AutoPanel:Sky:Apply": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "sky-apply"
+    },
+    "AutoPanel:Subject:Apply": {
+      "event.workflow": "Develop",
+      "event.subcategory": "AutoPanel",
+      "event.subtype": "subject-apply"
+    },
+    "Bonanza:Sentiment:Prompt": {
+      "event.workflow": "@{lrm.where}",
+      "event.subcategory": "Feedback",
+      "event.subtype": "sentiment-prompt",
+      "event.type": "view",
+      "content.action": "@{lrm.feature}"
+    },
+    "Bonanza:Sentiment:Submit": {
+      "event.workflow": "@{lrm.where}",
+      "event.subcategory": "Feedback",
+      "event.subtype": "sentiment-submit",
+      "event.value": "@{lrm.which}",
+      "content.action": "@{lrm.feature}"
+    },
+     "Bonanza:Feedback:Cancel": {
+      "event.workflow": "@{lrm.where}",
+      "event.subcategory": "Feedback",
+      "event.subtype": "feedback-cancel",
+      "content.action": "@{lrm.feature}"
+    },
+     "Bonanza:Feedback:Enter": {
+      "event.workflow": "@{lrm.where}",
+      "event.subcategory": "Feedback",
+      "event.subtype": "feedback-enter",
+      "content.action": "@{lrm.feature}"
+    },
+     "Bonanza:Feedback:Submit": {
+      "event.workflow": "@{lrm.where}",
+      "event.subcategory": "Feedback",
+      "event.subtype": "feedback-submit",
+      "event.value": "@{lrm.which}",
+      "event.error_type": "@{lrm.what}"
+    },
+    "Color:B&W:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "bw-off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:B&W:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "bw-on",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:Balance": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-balance",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:Blend": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-blending",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:Done": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-done",
+      "event.type": "button",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-entered",
+      "ui.view_type": "modal-view",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:GlobalHue": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-global",
+      "event.value": "hue",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:GlobalLum": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-global",
+      "event.value": "luminance",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:GlobalSat": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-global",
+      "event.value": "saturation",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:GlobalWheel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-global",
+      "event.type": "either-pin",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:HighlightsHue": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-highlights",
+      "event.value": "hue",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:HighlightsLum": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-highlights",
+      "event.value": "luminance",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:HighlightsSat": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-highlights",
+      "event.value": "saturation",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:HighlightsWheel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "highlights-wheel",
+      "event.type": "either-pin",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:MidtonesHue": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-midtones",
+      "event.value": "hue",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:MidtonesLum": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-midtones",
+      "event.value": "luminance",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:MidtonesSat": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-midtones",
+      "event.value": "saturation",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:MidtonesWheel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-midtones",
+      "event.type": "either-pin",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:ResetAllRanges": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-reset",
+      "event.value": "all",
+      "event.type": "overflow-menu",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:ShadowsHue": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-shadows",
+      "event.value": "hue",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:ShadowsLum": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-shadows",
+      "event.value": "luminance",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:ShadowsSat": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-shadows",
+      "event.value": "saturation",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Grade:ShadowsWheel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "grading-shadows",
+      "event.type": "either-pin",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Mixer:Hue": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HSLAdjustments",
+      "event.subtype": "hue",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Mixer:Luminance": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HSLAdjustments",
+      "event.subtype": "luminance",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Mixer:Saturation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "saturation",
+      "event.type": "mixer",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Saturation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "saturation",
+      "event.type": "slider",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Temp": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "temperature",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Tint": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "tint",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:Vibrance": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "vibrance",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:WBeyedropper": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "picker",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Color:WBpreset": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "preset",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Community:BlockUser": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "block-user",
+      "event.type": "relation"
+    },
+    "Community:EditsScrolled": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "scrolled"
+    },
+    "Community:Facet:Cleared": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "cleared"
+    },
+    "Community:Facet:Featured": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "featured"
+    },
+    "Community:Facet:Keyword": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "keyword"
+    },
+    "Community:Facet:People": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "people"
+    },
+    "Community:Facet:PresetDownloadable": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "preset-downloadable"
+    },
+    "Community:Facet:Remixable": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "remixable"
+    },
+    "Community:Facet:SubjectMatter": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet-subjectmatter",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "Community:Facet:Title": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "title"
+    },
+    "Community:FilterByTopic": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "filter-applied"
+    },
+    "Community:Follow": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "followed",
+      "event.type": "relation"
+    },
+    "Community:GetAsPreset": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "presets-savediscover-saved"
+    },
+    "Community:Info": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "info-tab"
+    },
+    "Community:Like": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "like-post"
+    },
+    "Community:PlaybackStarted": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "post-opened",
+      "content.id": "@{lrm.communitypost.uid}",
+      "content.author": "@{lrm.communitypost.author}",
+      "lr.discover_id": "@{lrm.communitypost.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+    "Community:PlaybackStarted:Mine": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "post-opened-own",
+      "content.id": "@{lrm.communitypost.uid}",
+      "content.author": "@{lrm.communitypost.author}",
+      "lr.discover_id": "@{lrm.communitypost.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+    "Community:PostOpened": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "post-opened",
+      "content.id": "@{lrm.communitypost.uid}",
+      "content.author": "@{lrm.communitypost.author}",
+      "content.status": "@{lrm.what}",
+      "lr.discover_id": "@{lrm.communitypost.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+    "Community:PostOpened:Mine": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "post-opened",
+      "content.id": "@{lrm.communitypost.uid}",
+      "content.author": "@{lrm.communitypost.author}",
+      "content.status": "@{lrm.what}",
+      "lr.discover_id": "@{lrm.communitypost.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+      "Community:Remix:ChangeVersion": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "post-change-version",
+      "content.id": "@{lrm.communitypost.uid}",
+      "content.author": "@{lrm.communitypost.author}",
+      "lr.discover_id": "@{lrm.communitypost.uid}"
+    },
+    "Community:ReportAbuse": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "report-abuse",
+      "event.type": "external-web"
+    },
+    "Community:UnblockUser": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "unblock-user",
+      "event.type": "relation"
+    },
+    "Community:Unfollow": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "unfollowed",
+      "event.type": "relation"
+    },
+    "Crop:ARselected": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-ar-selected",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "event.value": "@{lrm.which}"
+    },
+    "Crop:AR:Selected": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-ar-selected",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "event.value": "@{lrm.which}"
+    },
+      "Crop:AR:Locked": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-ar-lock-toggle",
+      "event.type": "locked",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Crop:AR:Unlocked": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-ar-lock-toggle",
+      "event.type": "unlocked",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Crop:Cancelled": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-dismissed",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Crop:Confirmed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-done",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Crop:Dismissed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-dismissed",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Crop:Done": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-done",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Crop:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-entered",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Crop:FlippedAR": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-ar-flip",
+      "event.type": "button",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Crop:FlippedHV": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-image-flip",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Crop:Rotated90": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-rotate-ninety",
+      "event.type": "button",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Crop:Straightened": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Crop",
+      "event.subtype": "crop-rotate-auto",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:ColorNoiseReduction": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-color",
+      "event.value": "amount",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:ColorNoiseReductionDetail": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-color",
+      "event.value": "detail",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:ColorNoiseReductionSmoothness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-color",
+      "event.value": "smoothness",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:NoiseReduction": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-luminance",
+      "event.value": "amount",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:NoiseReductionContrast": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-luminance",
+      "event.value": "contrast",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:NoiseReductionDetail": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "noise-reduction-luminance",
+      "event.value": "detail",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:Sharpening": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "sharpen-master",
+      "event.value": "amount",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:SharpeningDetail": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "sharpening",
+      "event.value": "detail",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:SharpeningMasking": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "sharpening",
+      "event.value": "masking",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Detail:SharpeningRadius": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "sharpening",
+      "event.value": "radius",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Clarity": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "clarity",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Dehaze": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "dehaze",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Grain": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "grain",
+      "event.value": "amount",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Grain Roughness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "grain",
+      "event.value": "roughness",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Effects:GrainRoughness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "grain",
+      "event.value": "roughness",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Grain Size": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "grain",
+      "event.value": "size",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:GrainSize": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Detail",
+      "event.subtype": "grain",
+      "event.value": "size",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Texture": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "texture",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:Vignette": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "post-crop-vignetting",
+      "event.value": "amount",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:VignetteFeather": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "post-crop-vignetting",
+      "event.value": "feather",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:VignetteHighlights": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "post-crop-vignetting",
+      "event.value": "highlights",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:VignetteMidpoint": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "post-crop-vignetting",
+      "event.value": "midpoint",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Effects:VignetteRoundness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "post-crop-vignetting",
+      "event.value": "roundness",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Export:Photos:Failure": {
+      "event.workflow": "Export",
+      "event.subcategory": "ExportOperation",
+      "event.subtype": "exportjob-failure",
+      "event.count": "@{lrm.export.count}",
+      "content.category": "photo",
+      "content.author": "@{lrm.export.context}",
+      "content.size": "@{lrm.export.failed}",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.export.failure}"
+    },
+    "Export:Photos:Success": {
+      "event.workflow": "Export",
+      "event.subcategory": "ExportOperation",
+      "event.subtype": "exportjob-success",
+      "content.category": "photo",
+      "content.author": "@{lrm.export.context}",
+      "event.count": "@{lrm.export.count}",
+      "content.size": "@{lrm.export.succeeded}",
+      "content.action": "@{lrm.export.destination}",
+      "event.value": "@{lrm.export.path}",
+      "custom.lr_json_a": "@{lrm.export.options1}",
+      "custom.lr_json_b": "@{lrm.export.options2}",
+      "custom.lr_json_c": "@{lrm.export.explicit.cai}",
+      "custom.lr_eclipsefiles": "@{lrm.eclipsefiles}",
+      "custom.lr_implicitcai_jobsize": "@{lrm.implicitcai_jobsize}",
+      "custom.lr_implicitcai_success": "@{lrm.implicitcai_success}"
+    },
+    "Export:Videos:Failure": {
+      "event.workflow": "Export",
+      "event.subcategory": "ExportOperation",
+      "event.subtype": "exportjob-failure",
+      "event.count": "@{lrm.export.count}",
+      "content.category": "video",
+      "content.author": "@{lrm.export.context}",
+      "content.size": "@{lrm.export.failed}",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.export.failure}"
+    },
+    "Export:Videos:Success": {
+      "event.workflow": "Export",
+      "event.subcategory": "ExportOperation",
+      "event.subtype": "exportjob-success",
+      "content.category": "video",
+      "content.author": "@{lrm.export.context}",
+      "event.count": "@{lrm.export.count}",
+      "content.size": "@{lrm.export.succeeded}",
+      "content.action": "@{lrm.export.destination}",
+      "event.value": "@{lrm.export.path}"
+    },
+    "Export:Watermark:Settings": {
+      "event.workflow": "Export",
+      "event.subcategory": "ExportOperation",
+      "event.subtype": "watermark-settings"
+    },
+    "Geometry:Aspect": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "aspect",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:GuidedUpright:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-guided",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Horizontal": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "vertical",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Rotate": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "rotate",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Scale": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "scale",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Upright:Auto": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-auto",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Upright:Full": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-full",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Upright:Level": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-horizontal",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Upright:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Upright:Vertical": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "upright-vertical",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:Vertical": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "horizontal",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:XOffset": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "yoffset",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Geometry:YOffset": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Geometry",
+      "event.subtype": "xoffset",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Grid:Filter": {
+      "event.workflow": "Search",
+      "event.subcategory": "FilterUsed",
+      "event.subtype": "@{lrm.grid.filtered.by}"
+    },
+    "Heal:CA:ChangeVariation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-change-variation",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Heal:CA:Eraser": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-ca-eraser",
+      "event.type": "@{lrm.heal.type}",
+      "event.value": "@{lrm.heal.size}",
+      "event.count": "@{lrm.gauge}",
+      "content.action": "@{lrm.heal.fillmethod}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}",
+      "model.name": "@{lrm.model.name}",
+      "model.version": "@{lrm.model.version}",
+      "custom.lr_checkbox1": "@{lrm.heal.objectdetect}"
+    },
+    "Heal:CA:EraserCancel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-ca-eraser-cancel",
+      "event.type": "@{lrm.heal.type}",
+      "event.value": "@{lrm.heal.patience}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+      "Heal:CA:RefreshVariation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refresh-variations",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Heal:Cancelled": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-cancelled",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Heal:Discarded": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-discarded",
+      "event.type": "@{lrm.heal.mode}",
+      "event.count": "@{lrm.heal.layers}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Heal:Done": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-done",
+      "event.type": "@{lrm.heal.mode}",
+      "event.count": "@{lrm.heal.layers}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Heal:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-entered",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Heal:GenAI:TOU": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-tou"
+    },
+      "Heal:GenAI:Agree": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-agree"
+    },
+      "Heal:GenAI:Cancel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-cancel"
+    },
+      "Heal:GenAI:DeleteVariation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-delete-variation"
+    },
+      "Heal:GenAI:OpenTerms": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-open-terms"
+    },
+      "Heal:GenAI:Report:Cancel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-report-cancel"
+    },
+      "Heal:GenAI:Report:Enter": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-report-enter"
+    },
+      "Heal:GenAI:Report:Variation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-report-variation",
+      "content.status": "@{lrm.what}",
+      "custom.lr_json_a": "@{lrm.report.flags}",
+      "model.name": "@{lrm.model.name}",
+      "model.version": "@{lrm.model.version}"
+    },
+      "Heal:Legacy:Clone": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-legacy-clone",
+      "event.type": "@{lrm.heal.type}",
+      "event.value": "@{lrm.heal.size}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+      "Heal:Legacy:Heal": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-legacy-heal",
+      "event.type": "@{lrm.heal.type}",
+      "event.value": "@{lrm.heal.size}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+      "Heal:Mode:Change": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-mode-change",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Heal:People:GoRemove": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "remove-people-clusters",
+      "content.size": "@{lrm.count}",
+      "event.count": "@{lrm.gauge}"
+    },
+    "Heal:People:GoSearch": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "find-people-clusters",
+      "event.count": "@{lrm.gauge}",
+      "content.size": "@{lrm.faces.found}",
+      "model.name": "@{lrm.model.name}"
+    },
+    "Heal:Refine:Delete": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-delete",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Done": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-done",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-entered",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Feather": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-feather",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Opacity": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-opacity",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:PinChange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-pin-change",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Refresh": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-refresh",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:RefreshCancel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-refresh-cancel",
+      "event.type": "@{lrm.heal.type}",
+      "event.value": "@{lrm.heal.patience}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Heal:Refine:Size": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-refine-size",
+      "event.type": "@{lrm.heal.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "ui.view_type": "@{lrm.heal.zoomlevel}"
+    },
+    "Healing:Area": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "spot-removal-add",
+      "event.type": "area",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Healing:Spot": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "spot-removal-add",
+      "event.type": "spot",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Help:Contextual": {
+      "event.workflow": "Onboarding",
+      "event.subcategory": "Cooper",
+      "event.subtype": "menu-opened",
+      "event.type": "contextualhelp"
+    },
+    "History:ResetAdjustments": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "revert-to-original",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "History:ResetAll": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "reset-all",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "History:ResetToImport": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "reset-to-import",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "History:ResetToOpen": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "reset-to-open",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "IAP:Choice:Plan:CreditAmount": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "choice-credit-amount",
+      "event.type": "@{lrm.iap.choice.credits}"
+    },
+    "IAP:Choice:Plan:Duration": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "choice-duration",
+      "event.type": "@{lrm.iap.choice.duration}"
+    },
+    "IAP:Choice:Plan:Storage": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "choice-storage",
+      "event.type": "@{lrm.iap.choice.storage}"
+    },
+    "IAP:Detour:PrivacyPolicy": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "detour-privacy-policy"
+    },
+    "IAP:Detour:PurchaseConditions": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "detour-purchase-conditions"
+    },
+    "IAP:Detour:ToS": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "detour-tos"
+    },    
+    "IAP:Drilldown:Feature": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "drilldown-feature",
+      "content.action": "@{lrm.iap.drilldown.feature}"
+    },
+    "IAP:Drilldown:TryOut": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "drilldown-tryout",
+      "content.action": "@{lrm.iap.drilldown.feature}"
+    },
+    "IAP:Handoff": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "handoff",
+      "event.referrer": "@{lrm.iap.storefront}",
+      "content.action": "@{lrm.iap.referrer.type}",
+      "content.status": "@{lrm.iap.exit.feature}"
+    },
+    "IAP:Offerpage": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "offerpage",
+      "content.name" : "@{lrm.iap.offerpage.name}",
+      "content.type": "@{lrm.iap.referrer.feature}",
+      "event.type": "@{lrm.iap.referrer.identifier}",
+      "content.action": "@{lrm.iap.referrer.type}",
+      "content.version": "@{lrm.iap.referrer.version}",
+      "custom.lr_subscription_state": "@{lrm.iap.user.subscription_state}"
+    },
+    "IAP:Offerpage:Cancelled": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "offerpage-cancelled",
+      "event.referrer": "@{lrm.iap.offerpage.exitpath}"
+    },
+    "IAP:RestoreRequest": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "restore-request"
+    },
+    "IAP:TxnResult": {
+      "event.workflow": "Upsell",
+      "event.subcategory": "Conversion",
+      "event.subtype": "txn-result",
+      "content.id": "@{lrm.iap.txnsuccess.uid}",
+      "content.action": "@{lrm.iap.entry.feature}",
+      "content.status": "@{lrm.iap.exit.feature}",
+      "content.size": "@{lrm.iap.txn.assetcount}",
+      "event.value": "@{lrm.iap.txn.date}",
+      "event.referrer": "@{lrm.iap.txn.facts2}"
+    },
+    "Info:ImageFlagged": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "flag"
+    },
+    "Info:ImageRated": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "star-ratings"
+    },
+    "Import:Image": {
+      "event.workflow": "Import",
+      "event.subcategory": "Asset",
+      "event.subtype": "success",
+      "event.context_guid": "@{lrm.import.uuid}",
+      "event.count": "1",
+      "content.category": "photo",
+      "content.extension": "@{lrm.import.extension}",
+      "content.mimetype": "@{lrm.import.mediatype}",
+      "content.name": "@{lrm.import.destination}",
+      "content.size": "@{lrm.import.filesize}",
+      "content.status": "@{lrm.import.rawdefault}",
+      "content.type": "@{lrm.import.jobsource}",
+      "content.version": "@{lrm.import.dynamicrange}",
+      "custom.lr_asset_lens": "@{lrm.import.exiflens}",
+      "custom.lr_asset_make": "@{lrm.import.exifmake}",
+      "custom.lr_asset_model": "@{lrm.import.exifmodel}",
+      "custom.lr_eclipsefile": "@{lrm.eclipsefile}"
+
+    },
+    "Import:Image:Error": {
+      "event.workflow": "Import",
+      "event.subcategory": "Asset",
+      "event.subtype": "error",
+      "event.context_guid": "@{lrm.import.uuid}",
+      "event.count": "@{lrm.import.errorcount}",
+      "event.error_code": "@{lrm.import.errorcode}",
+      "event.error_desc": "@{lrm.import.errormessage}",
+      "event.type": "error",
+      "content.category": "photo",
+      "content.extension": "@{lrm.import.extension}",
+      "content.size": "@{lrm.import.filesize}",
+      "content.type": "@{lrm.import.jobsource}"
+    },
+     "Import:Video": {
+      "event.workflow": "Import",
+      "event.subcategory": "Asset",
+      "event.subtype": "success",
+      "event.context_guid": "@{lrm.import.uuid}",
+      "content.category": "video",
+      "content.extension": "@{lrm.import.extension}",
+      "content.mimetype": "@{lrm.import.mediatype}",
+      "content.size": "@{lrm.import.videofilesize}",
+      "content.type": "@{lrm.import.jobsource}",
+      "custom.lr_asset_ar": "@{lrm.import.ar}",
+      "custom.lr_asset_audiocodec": "@{lrm.import.audiocodec}",
+      "custom.lr_asset_videocodec": "@{lrm.import.videocodec}"
+    },
+      "Import:Video:Error": {
+      "event.workflow": "Import",
+      "event.subcategory": "Asset",
+      "event.subtype": "error",
+      "event.context_guid": "@{lrm.import.uuid}",
+      "event.count": "@{lrm.import.errorcount}",
+      "event.error_code": "@{lrm.import.errorcode}",
+      "event.error_desc": "@{lrm.import.errormessage}",
+      "event.type": "error",
+      "content.category": "video",
+      "content.extension": "@{lrm.import.extension}",
+      "content.size": "@{lrm.import.filesize}",
+      "content.type": "@{lrm.import.jobsource}"
+    },
+    "Keywords:Added": {
+      "event.workflow": "Keywords",
+      "event.subcategory": "KeywordAdded",
+      "event.subtype": "keyword-added",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Keywords:Deleted": {
+      "event.workflow": "Keywords",
+      "event.subcategory": "KeywordDeleted",
+      "event.subtype": "keyword-deleted",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Learn:Facet:Cleared": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "cleared"
+    },
+    "Learn:Facet:Level": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet-level",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "Learn:Facet:People": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "people"
+    },
+      "Learn:Facet:SubjectMatter": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet-subjectmatter",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "Learn:Facet:Title": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "title"
+    },
+    "Learn:Facet:Tools": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet-tools",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "Learn:Facet:Topic": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-facet-topic",
+      "event.type": "@{lrm.how}",
+      "event.value": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "Learn:FilterByTopic": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "filter-applied"
+    },
+    "Learn:Follow": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "followed"
+    },
+    "Learn:Tutorial:Completed": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "inspiration-tutorial-started",
+      "content.id": "@{lrm.tutorial.uid}",
+      "content.name": "@{lrm.tutorial.name}",
+      "content.status": "complete",
+      "lr.difficulty": "@{lrm.tutorial.difficulty}",
+      "lr.tutorialid": "@{lrm.tutorial.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+    "Learn:Tutorial:Exited": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "inspiration-tutorial-started",
+      "content.id": "@{lrm.tutorial.uid}",
+      "content.name": "@{lrm.tutorial.name}",
+      "content.status": "incomplete",
+      "lr.difficulty": "@{lrm.tutorial.difficulty}",
+      "lr.tutorialid": "@{lrm.tutorial.uid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}"
+    },
+    "LensBlur:Adjust:BlurAmount": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "adjust-blur-amount",
+      "event.type": "slider",
+      "event.value": "@{lrm.blur.amount}",
+      "ui.filter": "@{lrm.which}",
+      "ui.view_type": "@{lrm.what}"
+    },
+      "LensBlur:Adjust:FocalRange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "adjust-focal-range",
+      "event.type": "@{lrm.how}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "LensBlur:Adjust:SelectAperture": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "select-bokeh-preset",
+      "event.type": "@{lrm.what}",
+      "ui.filter": "@{lrm.which}"
+    },
+    "LensBlur:Change:DepthSource": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "change-menu-setting",
+      "event.type": "@{lrm.blur.depth.source}",
+      "event.value": "on"
+    },
+    "LensBlur:Change:Overlay": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "change-overlay",
+      "event.type": "osd-icon",
+      "event.value": "@{lrm.which}"
+    },
+    "LensBlur:Enter": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "lensblur-enter"
+    },
+    "LensBlur:Exit": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "lensblur-exit",
+      "event.type": "@{lrm.what}"
+    },
+      "LensBlur:Init": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "lensblur-init",
+      "model.type": "@{lrm.which}",
+      "event.value": "@{lrm.gauge}",
+      "content.size": "@{lrm.blur.filesize}"
+    },
+      "LensBlur:Toggle:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "toggle-lensblur",
+      "event.value": "on"
+    },
+    "LensBlur:Toggle:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "toggle-lensblur",
+      "event.value": "off"
+    },
+    "Light:Blacks": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "blacks",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:ChannelCurve": {
+      "event.workflow": "Develop",
+      "event.subcategory": "PointCurve",
+      "event.subtype": "point-curve-used",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:Contrast": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "contrast",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:CurveMode:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "curve-entered",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:Exposure": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "exposure",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:HDR:Limit": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "hdr-max"
+    },
+    "Light:HDR:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "hdr-switch",
+      "event.value": "off"
+    },
+      "Light:HDR:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "hdr-switch",
+      "event.value": "on"
+    },
+    "Light:Highlight": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "highlights",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:ParametricCurve": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Tone Curve",
+      "event.subtype": "parametric-curve",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:RGBCurve": {
+      "event.workflow": "Develop",
+      "event.subcategory": "PointCurve",
+      "event.subtype": "rgb-curve",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:SDRPreview:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-preview",
+      "event.value": "off"
+    },
+    "Light:SDRPreview:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-preview",
+      "event.value": "on"
+    },
+    "Light:SDR:Brightness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-brightness"
+    },
+    "Light:SDR:Contrast": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-contrast"
+    },
+    "Light:SDR:Clarity": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-clarity"
+    },
+    "Light:SDR:Highlights": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-highlights"
+    },
+    "Light:SDR:Shadows": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-shadows"
+    },
+    "Light:SDR:Whites": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-whites"
+    },
+    "Light:SDR:HighlightSaturation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "sdr-highlight-saturation"
+    },
+    "Light:Shadows": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "shadows",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Light:Whites": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "whites",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Loupe:Auto":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "auto-tone",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Loupe:PreliminaryImport":{
+      "event.workflow": "Import",
+      "event.subcategory": "Asset",
+      "event.subtype": "prelminary-import",
+      "event.type": "@{lrm.how}",
+      "content.category": "photo",
+      "content.version": "@{lrm.import.dynamicrange}",
+      "content.mimetype": "@{lrm.prelim.mediatype}"
+    },
+    "Loupe:Recalc:Done":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-done",
+      "event.value": "@{lrm.gauge}",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}",
+      "model.type": "@{lrm.recalc.features}"
+    },
+    "Loupe:Recalc:Paused":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-paused",
+      "event.value": "@{lrm.gauge}",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}",
+      "content.status": "@{lrm.which}"
+    },
+    "Loupe:Recalc:TryAgain":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-tryagain",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}"
+    },
+    "Loupe:Recalc:Undo":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-tryagain",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}"
+    },
+    "Loupe:Recalc:Dialog":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-dialog",
+      "event.type": "view",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}",
+      "custom.list_aes": "@{lrm.recalc.features}",
+      "custom.list_aes_remove": "@{lrm.recalc.dropped}"
+    },
+    "Masking:Brush:FeatheringChange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "brush-feather-change",
+      "event.type": "@{lrm.mask.feather.method}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Brush:FlowChange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "brush-flow-change",
+      "event.type": "@{lrm.mask.flow.method}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Brush:SizeChange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "brush-size-change",
+      "event.type": "@{lrm.mask.brushsize.method}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Color:Set": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-set",
+      "event.type": "colorrange",
+      "event.value": "@{lrm.mask.range}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Color:Slider": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-slider",
+      "event.type": "colorrange",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Depth:Set": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-set",
+      "event.type": "depthrange",
+      "event.value": "@{lrm.mask.range}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Depth:Slider": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-slider",
+      "event.type": "depthrange",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Blacks": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "blacks",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Clarity": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "clarity",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Contrast": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "contrast",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Dehaze": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "dehaze",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Defringe": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Optics",
+      "event.subtype": "local-defringe",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Exposure": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "exposure",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Highlights": {
+      "event.workflow": "Develop",
+      "event.subcategory": "highlights",
+      "event.subtype": "",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Noise": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Details",
+      "event.subtype": "noise-reduction-master",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Saturation": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Color",
+      "event.subtype": "saturation",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Shadows": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "shadows",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Sharpness": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Details",
+      "event.subtype": "sharpen-master",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Temp": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "temperature",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Texture": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Effects",
+      "event.subtype": "texture",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Tint": {
+      "event.workflow": "Develop",
+      "event.subcategory": "WhiteBalance",
+      "event.subtype": "tint",
+      "event.type": "tint",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Develop:Whites": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Light",
+      "event.subtype": "whites",
+      "event.type": "mask",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Luminance:Set": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-set",
+      "event.type": "luminancerange",
+      "event.value": "@{lrm.mask.range}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Luminance:Slider": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-range-slider",
+      "event.type": "luminancerange",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:BlendingChange": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-blendmode-change",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "@{lrm.mask.blendmode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Created": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-create",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "@{lrm.mask.blendmode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "model.name": "@{lrm.model.name}",
+      "model.type": "@{lrm.model.type}"
+    },
+    "Masking:Mask:CreateError": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-create-error",
+      "event.type": "error",
+      "event.error_type": "@{lr.mask.error}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Delete": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-delete",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Duplicate": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-duplicate",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:DuplicateAndInvert": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-duplicate-and-invert",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Hide": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-visibility",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "Off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Inverted": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-invert",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Moved": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-move",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:MoveDown": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-moved-in-mask-stack",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "within-group",
+      "ui.view_type": "context-menu",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:MoveUp": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-moved-in-mask-stack",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "within-group",
+      "ui.view_type": "context-menu",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Recompute": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-create-recompute",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "model.name": "@{lrm.model.name}",
+      "model.type": "@{lrm.model.name}"
+    },
+    "Masking:Mask:Rename": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-rename",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Resized": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-resize",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Rotated": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-rotate",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Mask:Show": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-visibility",
+      "event.type": "@{lrm.mask.mode}",
+      "event.value": "On",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Overlay:Color": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-overlay-color",
+      "event.value": "@{lrm.mask.color}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+      "Masking:Overlay:Show:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-overlay-visibility",
+      "event.value": "Off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Overlay:Show:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-overlay-visibility",
+      "event.value": "On",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Overlay:Type": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-overlay-mode",
+      "event.value": "@{lrm.mask.overlay}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:SelectionChanged": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-select",
+      "event.type": "@{lrm.mask.mode}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Masking:Tutorial:Exited": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "masking-tutorial-started",
+      "content.status": "incomplete",
+      "lr.steps_completed": "@{lrm.masktutorial.exitstep}",
+      "lr.total_steps": "@{lrm.masktutorial.totalsteps}"
+    },
+    "Masking:Tutorial:Started": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "masking-tutorial-started",
+      "content.status": "complete"
+    },
+    "Meta:ImageFlagged": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "flag"
+    },
+    "Meta:ImageRated": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "star-ratings"
+    },
+    "Meta:Screenshotted": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "screenshot-taken",
+      "event.value": "@{lrm.which}"
+    },
+    "Notification:Open": {
+      "event.workflow": "Notification",
+      "event.subcategory": "NotificationPanel",
+      "event.subtype": "open"
+    },
+    "Optics:LensCorrectionSwitch:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Optics",
+      "event.subtype": "lens-profile-correction-off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Optics:LensCorrectionSwitch:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Optics",
+      "event.subtype": "lens-profile-correction-on",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Optics:RemoveCA:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Optics",
+      "event.subtype": "remove-chromatic-aberration-off",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Optics:RemoveCA:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Optics",
+      "event.subtype": "remove-chromatic-aberration-on",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Organize:AddFilter": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Filtering",
+      "event.subtype": "add-filter",
+      "ui.filter": "@{lrm.which}",
+      "ui.search_keywords": "@{lrm.what}"
+    },
+    "Organize:RemoveFilter": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Filtering",
+      "event.subtype": "remove-filter",
+      "ui.filter": "@{lrm.which}",
+      "ui.search_keywords": "@{lrm.what}"
+    },
+    "Overflow:CopySettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "copy-settings",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Overflow:PasteSettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "History",
+      "event.subtype": "paste-settings",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Applied": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-applied",
+      "event.type": "@{lrm.preset.group}",
+      "event.value": "@{lrm.preset.amount}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "content.name": "@{lrm.preset.premiumpreset}",
+      "lr.premiumpack": "@{lrm.preset.premiumpack}",
+      "model.name": "@{lrm.model.name}",
+      "model.type": "@{lrm.model.type}",
+      "lr.tracking_id": "@{lrm.uss.trackingid}",
+      "lr.request_id": "@{lrm.uss.requestid}",
+      "lr.discover_id": "@{lrm.uss.discoverid}",
+      "lr.feed_pos": "@{lrm.uss.feedpos}",
+      "event.count": "@{lrm.gauge}"
+    },
+    "Presets:CreatePreset:AllSettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-selection",
+      "event.type": "all",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:DefaultSettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-selection",
+      "event.type": "default",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:Dismissed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-dismissed",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-entered",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:ModifiedSettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-selection",
+      "event.type": "modified",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:NoneSettings": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-selection",
+      "event.type": "none",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:CreatePreset:Saved": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-createpreset-saved",
+      "event.type": "@{lrm.preset.usedparams}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}",
+      "model.name": "@{lrm.model.name}",
+      "model.type": "@{lrm.model.type}"
+    },
+    "Presets:Discover:StyleFilter": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-discover-stylefilter",
+      "event.type": "@{lrm.preset.stylefilter}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-entered",
+      "event.type": "@{lrm.preset.tab}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:ImportPresets:Success": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-import-success",
+      "event.type": "@{lrm.presets.import.filetype}",
+      "event.count": "@{lrm.presets.import.successcount}"
+    },
+    "Presets:ImportPresets:Error": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-import-error",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.presets.import.error}",
+      "event.count": "@{lrm.presets.import.errorcount}"
+    },
+    "Presets:Premium:Group": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-premium-group",
+      "event.type": "@{lrm.preset.premiumgroup}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:AddFave": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-addfave",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:AuthorPage": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-authorpage",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:Follow": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-follow",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:MoreLikeThis": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-morelikethis",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:Save": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-save",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:SaveNamed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-savenamed",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Recommended:Unfollow": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "preset-recommended-unfollow",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Presets:Subtab": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Presets",
+      "event.subtype": "presets-subtab",
+      "event.type": "@{lrm.preset.tab}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Profile:Confirmed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Profile",
+      "event.subtype": "profile-applied",
+      "event.value": "@{lrm.profile.name}",
+      "event.type": "@{lrm.profile.group}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Profile:Dismissed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Profile",
+      "event.subtype": "profile-browser-closed",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Profile:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Profile",
+      "event.subtype": "profile-browser-opened",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Profile:ImportProfiles:Error": {
+      "event.workflow": "Import",
+      "event.subcategory": "Profile",
+      "event.type": "error",
+      "event.subtype": "error",
+      "event.count": "@{lrm.profile.import.errorcount}",
+      "event.error_desc": "@{lrm.profile.import.error}"
+    },
+    "Profile:ImportProfiles:Success": {
+      "event.workflow": "Import",
+      "event.subcategory": "Profile",
+      "event.subtype": "profiles-import-success",
+      "event.type": "@{lrm.profile.import.filetype}",
+      "event.count": "@{lrm.profile.import.successcount}",
+      "event.error_desc": "@{lrm.profile.import.error}"
+    },
+    "Profile:PercentageChanged": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Profile",
+      "event.subtype": "profile-amount-used",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Review:ImageFlagged": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "flag"
+    },
+    "Review:ImageRated": {
+      "event.workflow": "Organize",
+      "event.subcategory": "Cull",
+      "event.subtype": "star-ratings"
+    },
+    "Select:PasteEdits": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Batch",
+      "event.subtype": "paste",
+      "lr.paste_count": "@{lrm.select.count}",
+      "content.category": "@{lrm.content.category}",
+      "content.version": "@{lrm.asset.dynamicrange}",
+      "content.extension": "@{lrm.content.extension}"
+    },
+    "Selective:BrushStrokeDrawn": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "brush-stroke-add"
+    },
+    "Selective:EraserStrokeDrawn": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "brush-stroke-add"
+    },
+    "Selective:LinearGradientDrawn": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "graduated-filter-add"
+    },
+    "Selective:RadialGradientDrawn": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "radial-filter-add"
+    },
+    "Settings:AddCopyright:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Import",
+      "event.subtype": "copyright",
+      "event.value": "off"
+    },
+    "Settings:AddCopyright:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Import",
+      "event.subtype": "copyright",
+      "event.value": "on"
+    },
+    "Settings:Cache:MaximumSize": {
+      "event.workflow": "Settings",
+      "event.subcategory": "LocalStorage",
+      "event.subtype": "cache-size",
+      "event.value": "@{lrm.which}"
+    },
+    "Settings:CAI:Connected:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-connected-accounts",
+      "event.value": "off"
+    },
+    "Settings:CAI:Connected:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-connected-accounts",
+      "event.value": "on"
+    },
+    "Settings:CAI:Credentials:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-credentials",
+      "event.value": "off"
+    },
+      "Settings:CAI:Credentials:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-credentials",
+      "event.value": "on"
+    },
+    "Settings:CAI:Edits:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-edits",
+      "event.value": "off"
+    },
+    "Settings:CAI:Edits:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-edits",
+      "event.value": "on"
+    },
+    "Settings:CAI:ManageConnected": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-manage-connected-acounts",
+      "event.value": "@{lrm.where}"      
+    },
+    "Settings:CAI:Producer:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-producer",
+      "event.value": "off"
+    },
+    "Settings:CAI:Producer:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-producer",
+      "event.value": "on"
+    },
+    "Settings:CAI:StoreIn": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Export",
+      "event.subtype": "cai-storage",
+      "event.value": "@{lrm.which}"      
+    },    
+    "Settings:ClearCaches": {
+      "event.workflow": "Settings",
+      "event.subcategory": "LocalStorage",
+      "event.subtype": "cache-clear"
+    },
+    "Settings:DiagnosticLog": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Account",
+      "event.subtype": "diagnostic-log"
+    },
+    "Settings:People:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "General",
+      "event.subtype": "people-view",
+      "event.value": "off"
+    },
+    "Settings:People:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "General",
+      "event.subtype": "people-view",
+      "event.value": "on"
+    },
+    "Settings:PreventSleep:Off": {
+      "event.workflow": "Settings",
+      "event.subcategory": "General",
+      "event.subtype": "prevent-sleep",
+      "event.value": "off"
+    },
+    "Settings:PreventSleep:On": {
+      "event.workflow": "Settings",
+      "event.subcategory": "General",
+      "event.subtype": "prevent-sleep",
+      "event.value": "on"
+    },
+      "Settings:DeleteAccount:Start": {
+      "event.workflow": "Account",
+      "event.subcategory": "DeleteAccount",
+      "event.subtype": "delete-open",
+      "event.type": "view"
+    },
+    "Settings:DeleteAccount:Stop": {
+      "event.workflow": "Account",
+      "event.subcategory": "DeleteAccount",
+      "event.subtype": "delete-confirm",
+      "event.type": "view"
+    },
+    "Settings:DeleteAccount:Cancel": {
+      "event.workflow": "Account",
+      "event.subcategory": "DeleteAccount",
+      "event.subtype": "delete-cancel",
+      "event.type": "view"
+    },
+    "Settings:RawDefaults:Adobe": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Import",
+      "event.subtype": "raw-defaults",
+      "event.value": "adobe"
+    },
+    "Settings:RawDefaults:Camera": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Import",
+      "event.subtype": "raw-defaults",
+      "event.value": "camera"
+    },
+    "Settings:RawDefaults:Preset": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Import",
+      "event.subtype": "raw-defaults",
+      "event.value": "preset"
+    },
+    "Settings:ResetCoachmarks": {
+      "event.workflow": "Settings",
+      "event.subcategory": "Interface",
+      "event.subtype": "coachmark-reset"
+    },
+    "Sharing:Album:Shared": {
+      "event.workflow": "Share",
+      "event.subcategory": "Sharing",
+      "event.subtype": "enable-sharing",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:Album:Unshared": {
+      "event.workflow": "Share",
+      "event.subcategory": "Sharing",
+      "event.subtype": "stop-sharing",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:Album:UserInvited": {
+      "event.workflow": "Share",
+      "event.subcategory": "Sharing",
+      "event.subtype": "people-invited",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:Others:AssetsAdded": {
+      "event.workflow": "Share",
+      "event.subcategory": "ContributeImagesRedaction",
+      "event.subtype": "contribute-redaction-options",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:Others:AssetsDeleted": {
+      "event.workflow": "Share",
+      "event.subcategory": "DeleteContributedImages",
+      "event.subtype": "delete-contributed-images",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:QRCode:Saved": {
+      "event.workflow": "Share",
+      "event.subcategory": "Share",
+      "event.subtype": "qr-code-downloaded",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:QRCode:Shared": {
+      "event.workflow": "Share",
+      "event.subcategory": "Share",
+      "event.subtype": "qr-code-copied",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+      "Sharing:Share:CopyInstantly": {
+      "event.workflow": "Share",
+      "event.subcategory": "Share",
+      "event.subtype": "copy-instantly",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },      
+      "Sharing:Share:LinkShared": {
+      "event.workflow": "Share",
+      "event.subcategory": "Share",
+      "event.subtype": "link-shared",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+      "Sharing:Share:QRCode": {
+      "event.workflow": "Share",
+      "event.subcategory": "Share",
+      "event.subtype": "qr-code-viewed",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "Sharing:Shared:ToAdhoc": {
+      "event.workflow": "Share",
+      "event.subcategory": "Adhoc",
+      "event.subtype": "only-show-in-albums"
+    },
+    "Tab:Community": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "tapped"
+    },
+    "Tab:Learn": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "tapped"
+    },
+    "tap_apc_trigger": {
+      "event.workflow": "APC",
+      "event.subcategory": "Camera",
+      "event.subtype": "trigger-button"
+    },
+    "Tap_search_start": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-field"
+    },
+    "Tap_searchDone": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-field"
+    },
+    "Tap_search_textField": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-field"
+    },
+    "Tap_search_autocomplete": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-auto-complete-selection"
+    },
+    "Tap_search_fieldBtn": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-field"
+    },
+    "UGC:MyProfile:Edit": {
+      "event.workflow": "UGC",
+      "event.subcategory": "MyProfile",
+      "event.subtype": "edit",
+      "event.type": "external-web"
+    },
+    "UGC:Post:Deleted": {
+      "event.workflow": "UGC",
+      "event.subcategory": "ShareEdits",
+      "event.subtype": "deleted"
+    },
+    "UGC:Post:LinkCopied": {
+      "event.workflow": "UGC",
+      "event.subcategory": "ShareEdits",
+      "event.subtype": "link-copied",
+      "content.status": "@{lrm.what}"
+    },
+    "UGC:Post:Updated": {
+      "event.workflow": "UGC",
+      "event.subcategory": "Post",
+      "event.subtype": "update",
+      "event.value": "@{lrm.submission.metadata}"
+    },
+    "UGC:Remix:Reset": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-reset",
+      "event.value": "@{lrm.which}"
+    },
+    "UGC:Remix:Started": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-started",
+      "event.type": "@{lrm.how}",
+      "content.id": "@{lrm.remixable.id}"
+    },
+    "UGC:Remix:SubmissionCancel": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-submission-cancel"
+    },
+    "UGC:Remix:SubmissionError": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-submission-error",
+      "event.error_type": "@{lrm.error}"
+    },
+    "UGC:Remix:SubmissionStart": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-submission-start"
+    },
+    "UGC:Remix:SubmissionSuccess": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remix-submission-success"
+    },
+    "Upsell:CarouselSwipe": {
+      "event.workflow": "Freemium",
+      "event.subcategory": "Upsell",
+      "event.subtype": "paywall-tab-selected"
+    },
+    "Upsell:Proceed:FromPaywall": {
+      "event.workflow": "Freemium",
+      "event.subcategory": "Upsell",
+      "event.subtype": "upgrade-triggered"
+    },
+    "Upsell:Txn:Success": {
+      "event.workflow": "Freemium",
+      "event.subcategory": "Upsell",
+      "event.subtype": "upgrade-successful"
+    },
+    "Versions:Entered": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "entered",
+      "event.count": "@{lrm.version.count.expl}"
+    },
+    "Versions:Version:Applied": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "restored"
+    },
+    "Versions:Version:Deleted": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "deleted"
+    },
+    "Versions:Version:DeletedHistory": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "deleted-history"
+    },
+    "Versions:Version:ExplicitlyCreated": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "explicitly-created",
+      "content.author": "@{lrm.version.editsoriginator}"
+    },
+    "Versions:Version:ImplicitlyCreated": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "implicitly-created",
+      "event.value": "@{lrm.version.create.cause}",
+      "content.mimetype": "@{lrm.mimetype}",
+      "content.version": "@{lrm.version.dynamicrange}"
+    },
+    "Versions:Version:Renamed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "renamed"
+    },
+    "Versions:Version:Selected": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Versions",
+      "event.subtype": "selected",
+      "content.author": "@{lrm.version.editsoriginator}"
+    },
+   "Video:Audio:Mute": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-audio-mute"
+    },
+    "Video:Audio:Unmute": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-audio-unmute"
+    },
+   "Video:Backwd:Skip": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-backwd-skip",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Backwd:Slomo": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-backwd-slomo"
+    },
+    "Video:Backwd:Step": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-backwd-step",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Fullscreen:Off": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-fullscreen-off"
+    },
+    "Video:Fullscreen:On": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-fullscreen-on"
+    },
+    "Video:Fwd:Skip": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-fwd-skip",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Fwd:Slomo": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-fwd-slomo"
+    },
+    "Video:Fwd:Step": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-fwd-step",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Pause": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-pause",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Play": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-play",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Scrub": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-scrub"
+    },
+    "Video:Trim:In": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-trim-in",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Trim:Out": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-trim-out",
+      "event.type": "@{lrm.hit.how}"
+    },
+    "Video:Quality:Playback": {
+      "event.workflow": "Develop",
+      "event.subcategory": "Video",
+      "event.subtype": "video-quality-playback",
+      "event.value": "@{lrm.hit.which}"
+    }
+  },
+
+  "states": {
+    "Community:AuthorPage:BlockedByMe": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "blocked-by-me",
+      "event.type": "view"
+    },
+    "Community:AuthorPage:Edits": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "edits",
+      "event.type": "view"
+    },
+    "Community:AuthorPage:Followers": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "followers",
+      "event.type": "view"
+    },
+    "Community:AuthorPage:Following": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "following",
+      "event.type": "view"
+    },
+    "Community:AuthorPage:Remixes": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "remixes",
+      "event.type": "view"
+    },
+    "Community:AuthorPage:Tutorials": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "learn",
+      "event.type": "view"
+    },
+    "Community:Block:Confirm": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "block-confirm",
+      "event.type": "view"
+    },
+    "Community:Featured": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "featured-viewed"
+    },
+    "Community:Following": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "following-viewed"
+    },
+    "Community:ForYou": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "personalized-viewed"
+    },
+    "Community:New": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "new-viewed"
+    },
+    "Community:Remixes": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Discover",
+      "event.subtype": "remixes-viewed",
+      "event.type": "view"
+    },
+    "Community:Unblock:Confirm": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Author",
+      "event.subtype": "unblock-confirm",
+      "event.type": "view"
+    },
+    "Grid:Deleted": {
+      "event.workflow": "TrashItems",
+      "event.subcategory": "TrashUsage",
+      "event.subtype": "invoke-trash-grid"
+    },
+    "Heal:GenAI:Error": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-ai-dng-error",
+      "event.type": "error",
+      "event.error_code": "@{lrm.error.http}",
+      "event.error_desc": "@{lrm.error}"
+    },
+    "Heal:GenAI:Onboarding": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-genai-onboarding",
+      "event.type": "view"
+    },
+    "Heal:Onboarding:Cancel": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-onboarding-cancel",
+      "event.type": "view",
+      "lr.steps_completed": "@{lrm.healtutorial.exitstep}",
+      "lr.total_steps": "@{lrm.healtutorial.totalsteps}"
+    },
+    "Heal:Onboarding:Completed": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-onboarding-completed",
+      "event.type": "view",
+      "lr.steps_completed": "@{lrm.healtutorial.exitstep}",
+      "lr.total_steps": "@{lrm.healtutorial.totalsteps}"
+    },
+    "Heal:Onboarding:Next": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-onboarding-next",
+      "event.type": "view"
+    },
+    "Heal:Onboarding:Prev": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-onboarding-prev",
+      "event.type": "view"
+    },
+    "Heal:Onboarding:Start": {
+      "event.workflow": "Develop",
+      "event.subcategory": "HealErase",
+      "event.subtype": "heal-onboarding-start",
+      "event.type": "view"
+    },
+    "Grid:Search": {
+      "event.workflow": "Search",
+      "event.subcategory": "Request",
+      "event.subtype": "search-field"
+    },
+    "Learn:Browse:History": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "recently-viewed"
+    },
+    "Learn:ForYou": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "personalized-viewed"
+    },
+    "Learn:Tutorial": {
+      "event.workflow": "Cooper",
+      "event.subcategory": "Learn",
+      "event.subtype": "learn-open",
+      "content.id": "@{lrm.tutorial.uid}"
+    },
+    "LensBlur:Onboarding": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "onboarding",
+      "event.type": "view"
+    },
+    "LensBlur:Error": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LensBlur",
+      "event.subtype": "lensblur-error",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.blur.error}"
+    },
+    "Loupe:Recalc:Required":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-required",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}"
+    },
+    "Loupe:Recalc:Dialog":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-dialog",
+      "event.type": "view",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}",
+      "custom.list_aes": "@{lrm.recalc.features}",
+      "custom.list_aes_remove": "@{lrm.recalc.dropped}"
+    },
+    "Loupe:Recalc:Error":{
+      "event.workflow": "Develop",
+      "event.subcategory": "Eclipse",
+      "event.subtype": "recalc-error",
+      "event.type": "error",
+      "event.error_desc": "@{lrm.error}",
+      "event.referrer": "@{lrm.referrer}",
+      "content.action": "@{lrm.callmode}",
+      "custom.list_aes_causes": "@{lrm.recalc.causes}",
+      "custom.list_aes": "@{lrm.recalc.features}",
+      "custom.list_aes_remove": "@{lrm.recalc.dropped}"
+    },
+    "Masking:Toast:Recompute": {
+      "event.workflow": "Develop",
+      "event.subcategory": "LocalAdjustment",
+      "event.subtype": "mask-create-recompute",
+      "event.type": "view"
+    },
+    "People": {
+      "event.workflow": "People",
+      "event.subcategory": "PersonUpdated",
+      "event.subtype": "people-view-opened"
+    },
+    "Photo2Video:Drawer:CreditBalance": {
+      "event.workflow": "Statistics",
+      "event.subcategory": "AI-Credits",
+      "event.subtype": "credit-balance",
+      "event.referrer": "third-party-model",
+      "event.count": "@{credit-balance}"
+    },
+    "Settings:Account:CreditBalance": {
+      "event.workflow": "Statistics",
+      "event.subcategory": "AI-Credits",
+      "event.subtype": "credit-balance",
+      "event.referrer": "settings",
+      "event.count": "@{credit-balance}"
+    },
+    "Sharing:Share:CustomizeDisplay": {
+      "event.workflow": "Share",
+      "event.subcategory": "Display",
+      "event.subtype": "display-tab"
+    },
+    "Sharing:Share:Invite": {
+      "event.workflow": "Share",
+      "event.subcategory": "Sharing",
+      "event.subtype": "invite-tab",
+      "event.type": "view"
+    },
+    "Sharing:Share:LinkSettings": {
+      "event.workflow": "Share",
+      "event.subcategory": "Settings",
+      "event.subtype": "settings-entered"
+    },
+    "Sharing:Share:Options": {
+      "event.workflow": "Share",
+      "event.subcategory": "Sharing",
+      "event.subtype": "show-dialog",
+      "event.view": "view",
+      "event.referrer": "@{lrm.shareinvite.referrer}",
+      "event.share_guid": "@{lrm.groupalbum.shareguid}"
+    },
+    "UGC:MyProfile:Edits": {
+      "event.workflow": "UGC",
+      "event.subcategory": "MyProfile",
+      "event.subtype": "viewed"
+    },
+    "UGC:Post:LiveNow": {
+      "event.workflow": "UGC",
+      "event.subcategory": "ShareEdits",
+      "event.subtype": "live-now",
+      "event.type": "view",
+      "event.value": "@{lrm.submission.metadata}"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+s = {
+	id = "4D853472-947F-4C0F-A833-F71ECF3AF912",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Vignette - 01 - Light=Vignette - 01 - Light",
+	internalName = "Vignette - 01 - Light",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			PostCropVignetteAmount = -10,
+			PostCropVignetteFeather = 50,
+			PostCropVignetteHighlightContrast = 0,
+			PostCropVignetteMidpoint = 50,
+			PostCropVignetteRoundness = 0,
+			PostCropVignetteStyle = 1,
+			ProcessVersion = "10.0",
+		},
+		uuid = "C752E77F-CA88-430A-95BE-A0F01C71797B",
+	},
+	version = 0,
+}

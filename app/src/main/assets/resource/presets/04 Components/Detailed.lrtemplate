@@ -1,0 +1,19 @@
+s = {
+	id = "4D529110-8FBB-44E9-ABBA-F3F8244AD220",
+	internalName = "Detailed",
+	title = ZSTR "$$$/AgDevelopModule/Templates/Detail/Detailed=Detailed",
+	type = "Develop",
+	value = {
+		settings = {
+			Clarity2012 = 30,
+			EnableDetail = true,
+			ProcessVersion = "6.7",
+			SharpenDetail = 28,
+			SharpenEdgeMasking = 0,
+			SharpenRadius = 1.5,
+			Sharpness = 30,
+		},
+		uuid = "B3AFD8B3-4DF4-4641-A28A-4BCAE656AC04",
+	},
+	version = 0,
+}

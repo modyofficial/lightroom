@@ -1,0 +1,20 @@
+s = {
+	id = "03865AA9-58D2-4B04-9A8F-FEEF0F6BE318",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Vignette - 02 - Medium=Vignette - 02 - Medium",
+	internalName = "Vignette - 02 - Medium",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			PostCropVignetteAmount = -20,
+			PostCropVignetteFeather = 50,
+			PostCropVignetteHighlightContrast = 0,
+			PostCropVignetteMidpoint = 50,
+			PostCropVignetteRoundness = 0,
+			PostCropVignetteStyle = 1,
+			ProcessVersion = "10.0",
+		},
+		uuid = "A5684901-0603-4BAD-BF38-EA1AADA4C565",
+	},
+	version = 0,
+}

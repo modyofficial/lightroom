@@ -1,0 +1,20 @@
+s = {
+	id = "4462E340-E629-4016-A17A-98F134CEA5AC",
+	internalName = "Noise Reduction - 01 - Low",
+	title = ZSTR "$$$/AgDevelopModule/Templates/Detail/Noise Reduction 1 (Low)=Noise Reduction - 01 - Low",
+	type = "Develop",
+	value = {
+		settings = {
+			ColorNoiseReduction = 25,
+			ColorNoiseReductionDetail = 50,
+			ColorNoiseReductionSmoothness = 50,
+			EnableDetail = true,
+			LuminanceNoiseReductionContrast = 0,
+			LuminanceNoiseReductionDetail = 50,
+			LuminanceSmoothing = 25,
+			ProcessVersion = "6.7",
+		},
+		uuid = "A0E725CC-1F96-45AD-976E-5C7F864E7BE6",
+	},
+	version = 0,
+}

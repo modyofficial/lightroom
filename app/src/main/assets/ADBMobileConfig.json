@@ -1,0 +1,6 @@
+{
+  "global.privacy": "optedin",
+  "target.environmentId": "lrmobile",
+  "target.timeout": 5,
+  "target.clientCode": "adobeinternalmobiles"
+}

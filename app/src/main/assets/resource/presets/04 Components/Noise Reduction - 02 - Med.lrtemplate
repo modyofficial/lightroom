@@ -1,0 +1,20 @@
+s = {
+	id = "EE1B3BC4-6626-4D3A-A305-035797272671",
+	internalName = "Noise Reduction - 02 - Med",
+	title = ZSTR "$$$/AgDevelopModule/Templates/Detail/Noise Reduction 2 (Med)=Noise Reduction - 02 - Med",
+	type = "Develop",
+	value = {
+		settings = {
+			ColorNoiseReduction = 25,
+			ColorNoiseReductionDetail = 50,
+			ColorNoiseReductionSmoothness = 50,
+			EnableDetail = true,
+			LuminanceNoiseReductionContrast = 0,
+			LuminanceNoiseReductionDetail = 50,
+			LuminanceSmoothing = 50,
+			ProcessVersion = "6.7",
+		},
+		uuid = "8D15D1CF-9678-41BB-AF7C-C8C3A0A71043",
+	},
+	version = 0,
+}

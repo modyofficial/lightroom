@@ -1,0 +1,16 @@
+s = {
+	id = "7C97B96C-61BF-4146-BAE8-6300656BCEEA",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Grain - 01 - Light=Grain - 01 - Light",
+	internalName = "Grain - 01 - Light",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			GrainAmount = 29,
+			GrainFrequency = 49,
+			GrainSize = 28,
+		},
+		uuid = "83968226-2275-4BDA-AD61-D58EF28042C3",
+	},
+	version = 0,
+}

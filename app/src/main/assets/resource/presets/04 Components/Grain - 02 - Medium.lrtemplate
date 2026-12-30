@@ -1,0 +1,16 @@
+s = {
+	id = "C55A5B10-E26D-4300-B200-7609BA71B0AC",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Grain - 02 - Medium=Grain - 02 - Medium",
+	internalName = "Grain - 02 - Medium",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			GrainAmount = 56,
+			GrainFrequency = 39,
+			GrainSize = 38,
+		},
+		uuid = "91CFD8A9-8E3B-4D19-A57F-7D56D851FAFC",
+	},
+	version = 0,
+}

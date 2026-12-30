@@ -1,0 +1,20 @@
+s = {
+	id = "F1525D42-D6E4-4DFA-A3C2-B3DE5F842DDD",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Vignette - 03 - Heavy=Vignette - 03 - Heavy",
+	internalName = "Vignette - 03 - Heavy",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			PostCropVignetteAmount = -30,
+			PostCropVignetteFeather = 50,
+			PostCropVignetteHighlightContrast = 0,
+			PostCropVignetteMidpoint = 50,
+			PostCropVignetteRoundness = 0,
+			PostCropVignetteStyle = 1,
+			ProcessVersion = "10.0",
+		},
+		uuid = "F2D928C7-9C8E-41EF-B4C1-B894E5D699CE",
+	},
+	version = 0,
+}

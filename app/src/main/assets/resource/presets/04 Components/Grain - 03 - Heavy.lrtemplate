@@ -1,0 +1,16 @@
+s = {
+	id = "E94E7BBE-5626-496B-ADE1-BCD71737D849",
+	title = ZSTR "$$$/AgDevelopModule/Templates/04 - Components/Grain - 03 - Heavy=Grain - 03 - Heavy",
+	internalName = "Grain - 03 - Heavy",
+	type = "Develop",
+	value = {
+		settings = {
+			EnableEffects = true,
+			GrainAmount = 92,
+			GrainFrequency = 40,
+			GrainSize = 39,
+		},
+		uuid = "3E0A4027-C666-4DA5-83A0-E65B13C90E22",
+	},
+	version = 0,
+}

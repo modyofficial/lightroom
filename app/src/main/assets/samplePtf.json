@@ -1,0 +1,104 @@
+{
+  "header": {
+    "author": "Kai Ortmanns",
+    "author_url": "https://lightroom.adobe.com/users/kaiortmanns",
+    "title": "$$$/PTF/header/title=Surfing",
+    "sp_description": "$$$/PTF/header/sp_description=This tutorial shows basic light editing.",
+    "tutorial_ptf_id": "80ef1c00-d121-11e8-aa10-cd5cbd914a6e",
+    "tutorial_ptf_version": "0.1",
+    "tutorial_url": "https://lightroom.adobe.com/tutorials/80ef1c00-d121-11e8-aa10-cd5cbd914a6e",
+    "last_published_date": "2018-10-16T11:05:26+02:00",
+    "creation_date": "2018-10-16T11:05:26+02:00",
+    "published_date": "2018-10-16T11:05:26+02:00",
+    "keyword_tag_list": "",
+    "_products": [{
+      "_product": "LrA",
+      "_versionMin": "",
+      "_versionMax": ""
+    }, {
+      "_product": "LrIOS",
+      "_versionMin": "",
+      "_versionMax": ""
+    }, {
+      "_product": "LrCC",
+      "_versionMin": "",
+      "_versionMax": ""
+    }],
+    "image_before": "before.jpg",
+    "image_after": "after.jpg",
+    "language_list": [
+      "en_US",
+      "de_DE",
+      "es_ES"
+    ]
+  },
+  "proc_list": [{
+    "proc_name": "$$$/PTF/proc_name/Lighting=Lighting",
+    "proc_overview_text": "",
+    "proc_image_url": "",
+    "proc_video_url": "",
+    "proc_type": "Lighting",
+    "proc_id": "",
+    "proc_step_list": [{
+      "step_name": "$$$/PTF/step_name/Exposure=Exposure",
+      "step_image_url": "",
+      "step_video_url": "",
+      "step_url": "",
+      "step_sentence_list": [{
+        "step_node_id": "811d30e0-d121-11e8-aa10-cd5cbd914a6e",
+        "step_node_type": "slider",
+        "step_sentence_object_candidates": [{
+          "ptfObjectConfidence": 1,
+          "ptfObjectType": "CRTool",
+          "ptfObjectName": "null",
+          "ptfObjectId": "XMP",
+          "ptfValue": "crs:Exposure2012=\"1\"",
+          "valueMatchPolicy": "Snap"
+        }],
+        "step_sentence_text": "$$$/PTF/step_text/Exposure=Increase exposure just a bit to make the image slightly brighter."
+      }]
+    }, {
+      "step_name": "$$$/PTF/step_name/Contrast=Contrast",
+      "step_image_url": "",
+      "step_video_url": "",
+      "step_url": "",
+      "step_sentence_list": [{
+        "step_node_id": "811d30e1-d121-11e8-aa10-cd5cbd914a6e",
+        "step_node_type": "slider",
+        "step_sentence_object_candidates": [{
+          "ptfObjectConfidence": 1,
+          "ptfObjectType": "CRTool",
+          "ptfObjectName": "null",
+          "ptfObjectId": "XMP",
+          "ptfValue": "crs:Contrast2012=\"48\"",
+          "valueMatchPolicy": "Snap"
+        }],
+        "step_sentence_text": "$$$/PTF/step_text/Contrast=Increase contrast just a bit to make the image slightly more dramatic."
+      }]
+    }]
+  }],
+  "localization": {
+    "de_DE": {
+      "strings": [
+        "$$$/PTF/header/title=Surfen",
+        "$$$/PTF/header/sp_description=Dieses Tutorial zeigt die grundlegende Lichtbearbeitung.",
+        "$$$/PTF/proc_name/Lighting=Licht",
+        "$$$/PTF/step_name/Exposure=Belichtung",
+        "$$$/PTF/step_text/Exposure=Erhöhen Sie die Belichtung nur ein wenig, um das Bild etwas heller zu machen.",
+        "$$$/PTF/step_name/Contrast=Kontrast",
+        "$$$/PTF/step_text/Contrast=Erhöhen Sie den Kontrast nur ein wenig, um das Bild etwas dramatischer zu gestalten."
+      ]
+    },
+    "es_ES": {
+      "strings": [
+        "$$$/PTF/header/title=Surf",
+        "$$$/PTF/header/sp_description=Este tutorial muestra el procesamiento básico de la luz.",
+        "$$$/PTF/proc_name/Lighting=Iluminación",
+        "$$$/PTF/step_name/Exposure=Exposición",
+        "$$$/PTF/step_text/Exposure=Aumente la exposición sólo ligeramente para que la imagen sea un poco más brillante.",
+        "$$$/PTF/step_name/Contrast=Contraste",
+        "$$$/PTF/step_text/Contrast=Sólo aumente un poco el contraste para que la imagen sea más dramática."
+      ]
+    }
+  }
+}
