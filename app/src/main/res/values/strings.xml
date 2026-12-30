@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Lightroom Project</string>
+    <string name="app_name">Nexus</string>
     <string name="pick_image">اختيار صورة</string>
     <string name="photo_thumbnail">صورة مصغرة</string>
     <string name="no_photos">لا توجد صور</string>

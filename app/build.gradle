@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.example.lightroomproject'
+    namespace 'com.example.nexus'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.lightroomproject"
+        applicationId "com.example.nexus"
         minSdk 21
         targetSdk 34
         versionCode 1
