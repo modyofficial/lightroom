@@ -69,7 +69,7 @@ public class MainActivity extends AppCompatActivity {
 
         btnPickImage.setOnClickListener(v -> pickImageLauncher.launch("image/*"));
 
-        checkPermissionAndLoad();
+        loudPhotos();
     }
 
     private void checkPermissionAndLoad() {
@@ -131,6 +131,7 @@ public class MainActivity extends AppCompatActivity {
                     textView.setText("لا توجد صور");
                 } else {
                     textView.setText("صورة");
+                    imageView.setImageURI(Uri.parse(path));
                     // التحميل الفعلي للصورة يحتاج إلى مكتبة مثل Glide أو Picasso
                 }
             }
